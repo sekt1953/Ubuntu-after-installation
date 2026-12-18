@@ -46,18 +46,18 @@ Download *.png to:
 ### FreeCAD_1.0.0-conda-Linux-x86_64-py311.AppImage
 
 ```code
-nano ~/.local/share/applications/FreeCAD_1.0.0.desktop
+nano ~/.local/share/applications/FreeCAD_26.3.desktop
 ```
 
 ```txt
 [Desktop Entry]
 Type=Application
-Comment=FreeCAD_1.0.0
-Name=FreeCAD_1.0.0
-Name[da_DK]=FreeCAD_1.0.0
+Name=FreeCAD_26.3
+Name[da_DK]=FreeCAD_26.3
+Comment=FreeCAD_26.3
 Categories=Graphics;Science;Engineering;
 Icon=FreeCAD_0.22.png
-Exec=FreeCAD_1.0.0-conda-Linux-x86_64-py311.AppImage
+Exec=FreeCAD_26.3-Linux-x86_64.AppImage
 Terminal=false
 StartupNotify=true
 GenericName[da_DK]=CAD-program
